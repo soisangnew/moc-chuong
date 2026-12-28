@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mốc Chương • Biên tập chương video</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><strong><b aria-hidden="true">❚▶</b>Mốc Chương</strong><span>Video · Ngoại tuyến</span></header>
+<main>
+<p class="label">BIÊN TẬP VIDEO</p>
+<h1>Chia chương cho video</h1>
+<p class="sub">Nhập mốc bắt đầu và tên từng chương. Chọn dải màu để tìm đến dòng cần sửa.</p>
+<section class="ruler">
+  <div id="ribbon" aria-label="Các chương theo thời lượng"></div>
+  <div class="row"><output id="meta" aria-live="polite"></output><span id="end"></span></div>
+</section>
+<div class="grid">
+<section>
+  <div class="row"><label for="text">Mốc &amp; tiêu đề</label><button id="example">Dùng mẫu</button></div>
+  <textarea id="text" spellcheck="false" placeholder="00:00 Mở đầu&#10;00:25 Nội dung"></textarea>
+  <div class="fields">
+    <label>Thời lượng video<input id="duration" type="text" value="10:00" autocomplete="off"></label>
+    <label>Dịch mốc (giây)<input id="offset" type="number" value="0" step="0.1"></label>
+  </div>
+</section>
+<section>
+  <div class="row"><label for="output">Bản xuất</label>
+    <select aria-label="Định dạng đầu ra" id="kind">
+      <option value="txt">Văn bản</option><option value="vtt">WebVTT</option><option value="ffmeta">FFmetadata</option>
+    </select>
+  </div>
+  <textarea id="output" readonly></textarea>
+  <div class="row actions"><button id="copy">Sao chép</button><button id="save">Tải xuống ↓</button></div>
+</section>
+</div>
+<p role="status" id="notice"></p>
+<footer>Thời gian có thể viết 02:15 hoặc 01:02:15.500. Mốc 00:00 luôn cố định.</footer>
+</main>
+<script src="src.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
